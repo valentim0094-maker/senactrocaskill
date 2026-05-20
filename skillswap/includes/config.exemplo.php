@@ -1,17 +1,14 @@
 <?php
-// ============================================================
-// config.exemplo.php — Copie este arquivo para config.php
-// e preencha com suas credenciais locais
-// ============================================================
+
 
 define('DB_HOST',    'localhost');
 define('DB_NAME',    'skillswap');
-define('DB_USER',    'root');       // seu usuário MySQL
-define('DB_PASS',    '');           // sua senha MySQL
+define('DB_USER',    'root');
+define('DB_PASS',    'T@cio33510518');
 define('DB_CHARSET', 'utf8mb4');
 
 define('SITE_NAME', 'SkillSwap');
-define('SITE_URL',  'http://localhost/skillswap');
+define('SITE_URL',  'http://localhost/senactrocaskill');
 
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
