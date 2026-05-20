@@ -1,0 +1,11 @@
+# Configurações locais — NUNCA suba este arquivo
+includes/config.php
+
+# Dependências e cache
+vendor/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
