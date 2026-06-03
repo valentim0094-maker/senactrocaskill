@@ -118,7 +118,10 @@ if ($q !== '') {
                                     <?= mb_strtoupper(mb_substr($u['nome'], 0, 1)) ?>
                                 </div>
                                 <div style="flex:1;min-width:0;">
+                                    <a href="pages/perfil_publico.php?id=<?= $u['id'] ?>"
+                                    style="color:var(--white);text-decoration:none;">
                                     <div class="user-name"><?= h($u['nome']) ?></div>
+                                    </a>
                                     <div class="user-bio">
                                         <?= h(mb_substr($u['bio'] ?? 'Usuário SkillSwap', 0, 80)) ?>
                                     </div>

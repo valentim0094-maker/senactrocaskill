@@ -4,7 +4,7 @@
 define('DB_HOST',    'localhost');
 define('DB_NAME',    'skillswap');
 define('DB_USER',    'root');
-define('DB_PASS',    'T@cio33510518');
+define('DB_PASS',    '');
 define('DB_CHARSET', 'utf8mb4');
 
 define('SITE_NAME', 'SkillSwap');
